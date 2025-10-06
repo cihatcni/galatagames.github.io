@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cihat | Android Developer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: linear-gradient(135deg, #1e1e2f, #292943);
+      color: #f1f1f1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0.5rem auto 1.5rem;
+      line-height: 1.6;
+    }
+    a {
+      color: #00d0ff;
+      text-decoration: none;
+      border: 1px solid #00d0ff;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+    a:hover {
+      background: #00d0ff;
+      color: #111;
+    }
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 0.85rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <h1>👋 Merhaba, ben Cihat</h1>
+  <p>Android uygulamaları geliştiriyorum.</p>
+
+  <a href="privacy-policy.html">Gizlilik Politikası</a>
+  <footer>© <span id="year"></span> Cihat | Android Developer</footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
