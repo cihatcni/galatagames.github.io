@@ -1,2 +1,2 @@
-# galatagames.github.io
-Galata Games
+# cihatcni.github.io
+Cihat Bozkurt Cüni
